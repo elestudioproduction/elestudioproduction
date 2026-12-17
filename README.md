@@ -17,7 +17,7 @@ Each release comes with lyrics in Turkish, plus Arabic and English subtitles.
 
 ### 🎵 Latest release
 
-**Affet Beni Allah'ım**: a Turkish repentance ilahi, with lyrics. Watch it on the [YouTube channel](https://www.youtube.com/@ELESTUDIOPRODUCTION).
+**Affet Beni Allah'ım**: a Turkish repentance ilahi, with lyrics. [▶️ Watch it on YouTube](https://youtu.be/EqrV_K0tKMQ).
 
 ### 🛠️ Made with
 
